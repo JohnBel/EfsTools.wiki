@@ -1,3 +1,4 @@
+# Лицензии
 Данная программное обеспечение распространяется по лицензии [MIT](/License.md)
 
 Программа использует библиотеку [Commandline](https://github.com/commandlineparser/commandline) Copyright (c) 2005 - 2015 Giacomo Stelluti Scala & Contributors
